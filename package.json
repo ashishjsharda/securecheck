@@ -1,0 +1,48 @@
+{
+  "name": "securecheck",
+  "version": "1.0.0",
+  "description": "Open-source security testing library for detecting basic web vulnerabilities",
+  "main": "securecheck.js",
+  "bin": {
+    "securecheck": "./securecheck.js"
+  },
+  "scripts": {
+    "test": "node test.js",
+    "start": "node securecheck.js"
+  },
+  "keywords": [
+    "security",
+    "vulnerability",
+    "scanner",
+    "pentesting",
+    "web-security",
+    "owasp",
+    "security-testing",
+    "security-scanner",
+    "xss",
+    "ssl",
+    "https",
+    "security-headers",
+    "penetration-testing"
+  ],
+  "author": "Ashish Sharda <ashishjsharda@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ashishjsharda/securecheck.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ashishjsharda/securecheck/issues"
+  },
+  "homepage": "https://github.com/ashishjsharda/securecheck#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "files": [
+    "securecheck.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
